@@ -11,7 +11,7 @@ php bin/magento setup:static-content:deploy
 
 ## Before Release
 ```
-composer config repositories.magehost_performance-dashboard vcs https://github.com/magento/marketplace-eqp
+composer config repositories.magento_marketplace-eqp vcs https://github.com/magento/marketplace-eqp
 composer require --dev  squizlabs/php_codesniffer:2.6.2  magento/marketplace-eqp:1.0.5
 composer update
 {
