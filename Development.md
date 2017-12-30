@@ -26,7 +26,7 @@ composer update
 * Update [README.md](https://github.com/magehost/performance-dashboard/blob/master/README.md)
 * Update [CHANGELOG.md](https://github.com/magehost/performance-dashboard/blob/master/CHANGELOG.md)
 * Update [Install Guide](https://docs.google.com/document/d/1wN75IXYpYvBBMdMdVLDbbsNS5itp1SdNB0Eysf1zj2M/)
-* Update [User Guide](https://docs.google.com/document/d/1gLJVMtEORojexTtku7hn1PGVE1RRkGT2s6PoSZwYdZA/)
+* Update [User Guide](https://docs.google.com/document/d/1gLJVMtEORojexTtku7hn1PGVE1RRkGT2s6PoSZwYdZA/) - includes screenshot
 
 ## Draft and Test Release
 * Create [GitHub Release](https://github.com/magehost/performance-dashboard/releases/new)
@@ -34,4 +34,4 @@ composer update
 * Test zip file using [validate_m2_package.php](https://github.com/magento/marketplace-tools/blob/master/validate_m2_package.php)
 
 ## Upload to Marketplace
-[Edit Extension](https://developer.magento.com/extension/version/edit/id/22738/)
+* Using [Edit Extension](https://developer.magento.com/extension/version/edit/id/22738/)
