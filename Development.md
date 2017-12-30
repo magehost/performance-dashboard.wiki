@@ -21,7 +21,7 @@ composer update
     printf "\e[31m%s\e[0m\n" "$( vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --standard=MEQP2 --severity=10)"
 }
 ```
-
+* Update [composer.json](https://github.com/magehost/performance-dashboard/blob/master/composer.json)
 * Update [screenshot](https://github.com/magehost/performance-dashboard/blob/master/doc/screenshot.png)
 * Update [README.md](https://github.com/magehost/performance-dashboard/blob/master/README.md)
 * Update [CHANGELOG.md](https://github.com/magehost/performance-dashboard/blob/master/CHANGELOG.md)
