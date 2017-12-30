@@ -35,4 +35,4 @@ composer update
 
 ## Upload to Marketplace
 * Using [Edit Extension](https://developer.magento.com/extension/version/edit/id/22738/)
-* Check [current version in Marketplace](https://marketplace.magento.com/magehost-performance-dashboard.html)
+* In release notes paste changes since [current version in Marketplace](https://marketplace.magento.com/magehost-performance-dashboard.html)
