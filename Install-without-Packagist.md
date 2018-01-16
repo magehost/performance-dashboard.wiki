@@ -1,5 +1,5 @@
 ```
-composer config repositories.magehost_performance-dashboard vcs git@github.com:magehost/performance-dashboard.git
+composer config repositories.magehost_performance-dashboard vcs https://github.com/magehost/performance-dashboard
 composer require magehost/performance-dashboard
 php bin/magento module:enable MageHost_PerformanceDashboard
 php bin/magento setup:upgrade
