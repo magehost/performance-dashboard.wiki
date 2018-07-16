@@ -14,6 +14,7 @@ php bin/magento setup:static-content:deploy
 composer config repositories.magento_marketplace-eqp vcs https://github.com/magento/marketplace-eqp
 composer require --dev  squizlabs/php_codesniffer:2.6.2  magento/marketplace-eqp:1.0.5
 composer update
+vendor/bin/phpcs --config-set installed_paths "$(pwd)/magento-coding-standard"
 {
     vendor/bin/phpcbf  app/code/MageHost/PerformanceDashboard  --standard=MEQP2
     clear
