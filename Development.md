@@ -11,15 +11,16 @@ php bin/magento setup:static-content:deploy
 
 ## Before Release
 ```
-composer config repositories.magento_marketplace-eqp vcs https://github.com/magento/marketplace-eqp
-composer require --dev  squizlabs/php_codesniffer:2.6.2  magento/marketplace-eqp:1.0.5
-composer update
-vendor/bin/phpcs --config-set installed_paths "$(pwd)/magento-coding-standard"
+test -d magento-coding-standard || composer create-project --repository=https://repo.magento.com magento/marketplace-eqp magento-coding-standard
+#composer config repositories.magento_marketplace-eqp vcs https://github.com/magento/marketplace-eqp
+#composer require --dev  squizlabs/php_codesniffer:2.6.2  magento/marketplace-eqp:1.0.5
+composer --working-dir=magento-coding-standard update
+#vendor/bin/phpcs --config-set installed_paths "$(pwd)/magento-coding-standard"
 {
-    vendor/bin/phpcbf  app/code/MageHost/PerformanceDashboard  --standard=MEQP2
+    magento-coding-standard/vendor/bin/phpcbf  app/code/MageHost/PerformanceDashboard  --standard=MEQP2
     clear
-    vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --standard=MEQP2
-    printf "\e[31m%s\e[0m\n" "$( vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --standard=MEQP2 --severity=10)"
+    magento-coding-standard/vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --standard=MEQP2
+    printf "\e[31m%s\e[0m\n" "$( magento-coding-standard/vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --standard=MEQP2 --severity=10)"
 }
 ```
 * Update [composer.json](https://github.com/magehost/performance-dashboard/blob/master/composer.json)
