@@ -30,7 +30,7 @@ composer --working-dir=magento-coding-standard update
 ## Draft and Test Release
 * Create [GitHub Release](https://github.com/magehost/performance-dashboard/releases/new)
 * Download file, must be named `performance-dashboard-1.##.0.zip`
-* Test zip file using [validate_m2_package.php](https://github.com/magento/marketplace-tools/blob/master/validate_m2_package.php)
+* Test zip file using [validate_m2_package.php](https://raw.githubusercontent.com/magento/marketplace-tools/master/validate_m2_package.php)
 
 ## Upload to Marketplace
 * Using [Edit Extension](https://developer.magento.com/extension/version/edit/id/22738/)
