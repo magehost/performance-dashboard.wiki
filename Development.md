@@ -2,7 +2,7 @@
 ```
 cd ~/magento2
 composer config repositories.mh_performance_dashboard vcs git@github.com:magehost/performance-dashboard.git
-composer require --prefer-source magehost/performance-dashboard:dev-master
+composer require --prefer-source  magehost/performance-dashboard:dev-master
 php bin/magento module:enable MageHost_PerformanceDashboard
 php bin/magento setup:upgrade
 php bin/magento setup:di:compile
@@ -15,10 +15,10 @@ cd ~/magento2
 test -d magento-coding-standard || composer create-project magento/magento-coding-standard --stability=dev magento-coding-standard
 composer --working-dir=magento-coding-standard update
 {
-    magento-coding-standard/vendor/bin/phpcbf  vendor/magehost/performance-dashboard
+    magento-coding-standard/vendor/bin/phpcbf  --standard=Magento2  vendor/magehost/performance-dashboard
     clear
-    magento-coding-standard/vendor/bin/phpcs  vendor/magehost/performance-dashboard
-    printf "\e[31m%s\e[0m\n" "$( magento-coding-standard/vendor/bin/phpcs   app/code/MageHost/PerformanceDashboard  --severity=10)"
+    magento-coding-standard/vendor/bin/phpcs  --standard=Magento2  vendor/magehost/performance-dashboard
+    printf "\e[31m%s\e[0m\n" "$( magento-coding-standard/vendor/bin/phpcs  --standard=Magento2  app/code/MageHost/PerformanceDashboard  --severity=10)"
 }
 ```
 * Update [composer.json](https://github.com/magehost/performance-dashboard/blob/master/composer.json)
