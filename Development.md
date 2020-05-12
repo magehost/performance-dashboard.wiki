@@ -18,7 +18,7 @@ composer --working-dir=magento-coding-standard update
     magento-coding-standard/vendor/bin/phpcbf  --standard=Magento2  vendor/magehost/performance-dashboard
     clear
     magento-coding-standard/vendor/bin/phpcs  --standard=Magento2  vendor/magehost/performance-dashboard
-    printf "\e[31m%s\e[0m\n" "$( magento-coding-standard/vendor/bin/phpcs  --standard=Magento2  app/code/MageHost/PerformanceDashboard  --severity=10)"
+    printf "\e[31m%s\e[0m\n" "$( magento-coding-standard/vendor/bin/phpcs  --standard=Magento2  vendor/magehost/performance-dashboard  --severity=10)"
 }
 ```
 * Update [composer.json](https://github.com/magehost/performance-dashboard/blob/master/composer.json)
